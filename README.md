@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/logo/iso-marketlab.webp" alt="Logo de MarketLab" width="160" />
+  <img src="https://raw.githubusercontent.com/juanmasvc-source/marketlab/main/public/logo/iso-marketlab.webp" alt="Logo de MarketLab" width="160" />
 </p>
 
 <h1 align="center">MarketLab</h1>
@@ -9,7 +9,7 @@
 <p align="center">Hecho en el taller de Cursor (junio de 2026)</p>
 
 <p align="center">
-  <img src="assets/capturas/mercados.png" alt="Lista de mercados de Sí o No con su estado y fecha de cierre, y el saldo ficticio arriba" width="860" />
+  <img src="https://raw.githubusercontent.com/juanmasvc-source/marketlab/main/assets/capturas/mercados.png" alt="Lista de mercados de Sí o No con su estado y fecha de cierre, y el saldo ficticio arriba" width="860" />
 </p>
 
 ## Para qué sirve
@@ -22,7 +22,7 @@
 ## Cómo se ve
 
 <p align="center">
-  <img src="assets/capturas/mercado.png" alt="Detalle de un mercado con su gráfico de probabilidad y los porcentajes de Sí y No" width="760" />
+  <img src="https://raw.githubusercontent.com/juanmasvc-source/marketlab/main/assets/capturas/mercado.png" alt="Detalle de un mercado con su gráfico de probabilidad y los porcentajes de Sí y No" width="760" />
   <br><sub>Cada mercado muestra su probabilidad de Sí y de No.</sub>
 </p>
 
