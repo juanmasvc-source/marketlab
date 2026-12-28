@@ -1,10 +1,27 @@
-# MarketLab
+<p align="center">
+  <img src="public/logo/iso-marketlab.webp" alt="Logo de MarketLab" width="160" />
+</p>
 
-MarketLab is a fake-money prediction market app for the Cursor workshop.
+<h1 align="center">MarketLab</h1>
 
-## Setup
+<p align="center"><b>Un mercado de predicciones de Sí o No con dinero ficticio: apuestas a lo que crees que va a pasar y ves cómo cambia la probabilidad.</b></p>
 
-Open this repo in Cursor and run the setup command for your operating system.
+<p align="center">Hecho en el taller de Cursor (junio de 2026)</p>
+
+## Para qué sirve
+
+- **Mercados de Sí o No** sobre lo que puede pasar, cada uno con su probabilidad actual.
+- **Gráfico de probabilidad** que muestra cómo cambia la opinión del grupo.
+- **Saldo ficticio**: cada persona recibe dinero de juego al registrarse, así nadie arriesga dinero real.
+- **Cuentas e historial**: inicio de sesión, posiciones de cada persona y registro de movimientos.
+
+## Con qué está hecho
+
+Next.js (App Router y Server Actions), Supabase (autenticación y base de datos con RLS), TypeScript, Tailwind CSS y shadcn/ui, con pruebas en Vitest.
+
+## Cómo correrlo
+
+Abre el repositorio en Cursor y ejecuta el comando de instalación de tu sistema operativo.
 
 ### macOS / Linux
 
@@ -18,26 +35,26 @@ bash ./scripts/unix-setup.sh
 pwsh -ExecutionPolicy Bypass -File .\scripts\windows-setup.ps1
 ```
 
-If `pwsh` is not available:
+Si no tienes `pwsh`:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\scripts\windows-setup.ps1
 ```
 
-After setup finishes, open a new Cursor terminal.
+Cuando termine, abre una terminal nueva en Cursor.
 
-If a new PowerShell window still reports that `task` is not recognized, your
-execution policy is likely blocking the PowerShell profile that activates mise.
-Allow it once for your user, then open a new PowerShell window:
+Si una ventana nueva de PowerShell sigue diciendo que no reconoce `task`, tu política de
+ejecución probablemente bloquea el perfil que activa mise. Permítelo una vez para tu usuario y
+abre otra ventana de PowerShell:
 
 ```powershell
 Set-ExecutionPolicy -Scope CurrentUser -ExecutionPolicy RemoteSigned -Force
 ```
 
-## Run
+### Ejecutar
 
 ```bash
 task dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000).
+Abre [http://localhost:3000](http://localhost:3000).
