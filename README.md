@@ -8,12 +8,25 @@
 
 <p align="center">Hecho en el taller de Cursor (junio de 2026)</p>
 
+<p align="center">
+  <img src="assets/capturas/mercados.png" alt="Lista de mercados de Sí o No con su estado y fecha de cierre, y el saldo ficticio arriba" width="860" />
+</p>
+
 ## Para qué sirve
 
 - **Mercados de Sí o No** sobre lo que puede pasar, cada uno con su probabilidad actual.
 - **Gráfico de probabilidad** que muestra cómo cambia la opinión del grupo.
 - **Saldo ficticio**: cada persona recibe dinero de juego al registrarse, así nadie arriesga dinero real.
 - **Cuentas e historial**: inicio de sesión, posiciones de cada persona y registro de movimientos.
+
+## Cómo se ve
+
+<p align="center">
+  <img src="assets/capturas/mercado.png" alt="Detalle de un mercado con su gráfico de probabilidad y los porcentajes de Sí y No" width="760" />
+  <br><sub>Cada mercado muestra su probabilidad de Sí y de No.</sub>
+</p>
+
+<sub>Capturas con mercados y una cuenta inventados, en modo oscuro.</sub>
 
 ## Con qué está hecho
 
